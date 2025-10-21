@@ -1,0 +1,6 @@
+dpi: 300
+ocr_confidence_discard: 30
+overlap_threshold: 0.5
+fuzzy_same_threshold: 85
+image_nonwhite_ratio: 0.15
+selectable_ratio_pref: 0.85

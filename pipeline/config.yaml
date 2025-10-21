@@ -1,0 +1,5 @@
+dpi: 300
+selectable_ratio_threshold: 0.15
+min_text_length: 200
+image_nonwhite_ratio: 0.1
+log_level: INFO
